@@ -75,53 +75,33 @@ For a time step \(\Delta t\), the velocity update can be written as:
 **First electric acceleration:**
 
 $$
-\mathbf{v}^{-}
-=
-\mathbf{v}^{n}
-+
-\frac{q\Delta t}{2m}\mathbf{E}
+\mathbf{v}^{-}=\mathbf{v}^{n}+\frac{q\Delta t}{2m}\mathbf{E}
 $$
 
 **Magnetic rotation parameters:**
 
 $$
-\mathbf{t}
-=
-\frac{q\Delta t}{2m}\mathbf{B}
+\mathbf{t}=\frac{q\Delta t}{2m}\mathbf{B}
 $$
 
 $$
-\mathbf{s}
-=
-\frac{2\mathbf{t}}{1+|\mathbf{t}|^2}
+\mathbf{s}=\frac{2\mathbf{t}}{1+|\mathbf{t}|^2}
 $$
 
 **Velocity rotation:**
 
 $$
-\mathbf{v}'
-=
-\mathbf{v}^{-}
-+
-\mathbf{v}^{-}\times\mathbf{t}
+\mathbf{v}'=\mathbf{v}^{-}+\mathbf{v}^{-}\times\mathbf{t}
 $$
 
 $$
-\mathbf{v}^{+}
-=
-\mathbf{v}^{-}
-+
-\mathbf{v}'\times\mathbf{s}
+\mathbf{v}^{+}=\mathbf{v}^{-}+\mathbf{v}'\times\mathbf{s}
 $$
 
 **Second electric acceleration:**
 
 $$
-\mathbf{v}^{n+1}
-=
-\mathbf{v}^{+}
-+
-\frac{q\Delta t}{2m}\mathbf{E}
+\mathbf{v}^{n+1}=\mathbf{v}^{+}+\frac{q\Delta t}{2m}\mathbf{E}
 $$
 
 The particle position is subsequently advanced using the numerical integration scheme.
@@ -151,9 +131,7 @@ The numerical trajectory can be compared with the analytical circular orbit to e
 In crossed electric and magnetic fields, the guiding centre experiences a drift velocity given by:
 
 $$
-\mathbf{v}_{E\times B}
-=
-\frac{\mathbf{E}\times\mathbf{B}}{B^2}
+\mathbf{v}_{E\times B}=\frac{\mathbf{E}\times\mathbf{B}}{B^2}
 $$
 
 This drift is independent of the particle mass and charge.
@@ -165,10 +143,7 @@ When the magnetic field varies spatially, the guiding centre experiences a gradi
 In the guiding-centre approximation:
 
 $$
-\mathbf{v}_{\nabla B}
-=
-\frac{\mu}{qB^2}
-\mathbf{B}\times\nabla B
+\mathbf{v}_{\nabla B}=\frac{\mu}{qB^2}\mathbf{B}\times\nabla B
 $$
 
 where the magnetic moment is:
