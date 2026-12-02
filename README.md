@@ -43,11 +43,13 @@ The main objectives are:
 
 The motion of a non-relativistic particle of mass $m$ and electric charge $q$ in electromagnetic fields is governed by the Lorentz force equation:
 
+
 $$
 m\frac{d\mathbf{v}}{dt}
 =
 q\left(\mathbf{E}+\mathbf{v}\times\mathbf{B}\right)
 $$
+
 
 where:
 
