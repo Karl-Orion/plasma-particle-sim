@@ -38,9 +38,10 @@ The main objectives are:
 
 ## 2. Physical Background
 
+
 ### 2.1 Lorentz Force
 
-The motion of a non-relativistic particle of mass \(m\) and electric charge \(q\) in electromagnetic fields is governed by the Lorentz force equation:
+The motion of a non-relativistic particle of mass $m$ and electric charge $q$ in electromagnetic fields is governed by the Lorentz force equation:
 
 $$
 m\frac{d\mathbf{v}}{dt}
@@ -50,17 +51,18 @@ $$
 
 where:
 
-- \(m\): particle mass
-- \(q\): particle electric charge
-- \(\mathbf{v}\): particle velocity
-- \(\mathbf{E}\): electric field
-- \(\mathbf{B}\): magnetic field
+- $m$: particle mass
+- $q$: particle electric charge
+- $\mathbf{v}$: particle velocity
+- $\mathbf{E}$: electric field
+- $\mathbf{B}$: magnetic field
 
 The particle position evolves according to:
 
 $$
 \frac{d\mathbf{x}}{dt}=\mathbf{v}
 $$
+
 
 ### 2.2 The Boris Integrator
 
