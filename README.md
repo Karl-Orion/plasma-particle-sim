@@ -45,9 +45,7 @@ The motion of a non-relativistic particle of mass $m$ and electric charge $q$ in
 
 
 $$
-m\frac{d\mathbf{v}}{dt}
-=
-q\left(\mathbf{E}+\mathbf{v}\times\mathbf{B}\right)
+m\frac{d\mathbf{v}}{dt}=q\left(\mathbf{E}+\mathbf{v}\times\mathbf{B}\right)
 $$
 
 
